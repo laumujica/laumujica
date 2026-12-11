@@ -33,6 +33,10 @@ Laura ⚡
 ![Adobe Photoshop](https://img.shields.io/badge/Photoshop-%2331A8FF.svg?style=flat&logo=adobephotoshop&logoColor=white)
 ![Adobe InDesign](https://img.shields.io/badge/InDesign-49021F?style=flat&logo=adobeindesign&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-%23F24E1E.svg?style=flat&logo=figma&logoColor=white)
+![After Effects](https://img.shields.io/badge/After%20Effects-9999FF?style=flat&logo=adobeaftereffects&logoColor=white)
+![Premiere](https://img.shields.io/badge/Premiere-9999FF?style=flat&logo=adobepremierepro&logoColor=white)
+![Audition](https://img.shields.io/badge/Audition-00A7A7?style=flat&logo=adobeaudition&logoColor=white)
+![Corel Draw](https://img.shields.io/badge/Corel%20Draw-8CC63F?style=flat)
 
 ### Web & Development
 
@@ -42,11 +46,13 @@ Laura ⚡
 ![Git](https://img.shields.io/badge/Git-%23F05032.svg?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717.svg?style=flat&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC.svg?style=flat&logo=visualstudiocode&logoColor=white)
+![GitHub Desktop](https://img.shields.io/badge/GitHub%20Desktop-8034A9?style=flat&logo=github&logoColor=white)
 
 ### Hosting, Data & Deployment
 
 ![Firebase](https://img.shields.io/badge/Firebase-%23039BE5.svg?style=flat&logo=firebase)
 ![Firestore](https://img.shields.io/badge/Firestore-FFCA28.svg?style=flat&logo=firebase&logoColor=black)
+![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-222222?style=flat&logo=githubpages&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000.svg?style=flat&logo=vercel&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=cloudflare&logoColor=white)
 
@@ -56,5 +62,12 @@ Laura ⚡
 ![Claude](https://img.shields.io/badge/Claude-D97757.svg?style=flat)
 ![Gemini](https://img.shields.io/badge/Gemini-8E75B2.svg?style=flat&logo=googlegemini&logoColor=white)
 ![Adobe Firefly](https://img.shields.io/badge/Adobe%20Firefly-FF0000.svg?style=flat&logo=adobe&logoColor=white)
-![Notion](https://img.shields.io/badge/Notion-000000.svg?style=flat&logo=notion&logoColor=white)
 ![Markdown](https://img.shields.io/badge/Markdown-000000.svg?style=flat&logo=markdown&logoColor=white)
+
+### Organization & Collaboration
+
+![Notion](https://img.shields.io/badge/Notion-000000.svg?style=flat&logo=notion&logoColor=white)
+![ClickUp](https://img.shields.io/badge/ClickUp-7B68EE?style=flat&logo=clickup&logoColor=white)
+![Trello](https://img.shields.io/badge/Trello-0052CC?style=flat&logo=trello&logoColor=white)
+![Google Workspace](https://img.shields.io/badge/Google%20Workspace-4285F4?style=flat&logo=google&logoColor=white)
+![OneDrive](https://img.shields.io/badge/OneDrive-0078D4?style=flat&logo=microsoftonedrive&logoColor=white)
